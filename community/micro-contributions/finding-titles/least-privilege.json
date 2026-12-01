@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Least privilege",
+  "tip": "Ensure security finding titles clearly define the affected component and the exact scope of excessive permission or authority granted. Specific titles highlighting over-privileged access help responders quickly assess risk and enforce minimal access controls."
+}
