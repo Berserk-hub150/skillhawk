@@ -2,7 +2,7 @@
 
 <img src="assets/skillhawk-logo.png" alt="SkillHawk logo" width="190" />
 
-# SkillHawk
+# SkillHawks
 
 ### Security scanner + hands-on lab for AI Agent Skills, `SKILL.md` and MCP configs
 
