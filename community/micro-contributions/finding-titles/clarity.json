@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Clarity",
+  "tip": "Write finding titles that name both the specific vulnerability class and the affected component or endpoint, so engineers can immediately understand the risk without opening the full report."
+}
