@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Safe defaults",
+  "tip": "Prefer titles that state the observed behavior instead of an assumed worst case: name the component and the risky action, and let severity convey the alarm. This keeps findings readable and avoids overstating impact when a match turns out to be benign."
+}
