@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Clarity",
+  "tip": "Include the vulnerability type, the affected component or endpoint, and the main impact in each finding title. Avoid vague labels like 'Security issue' or 'Auth bug' so reviewers understand the risk before opening the report."
+}
