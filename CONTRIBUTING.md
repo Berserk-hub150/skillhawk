@@ -54,3 +54,10 @@ Read [Community Automation](docs/COMMUNITY_AUTOMATION.md), [External Scheduler](
 - Add a small Security Lab challenge or hint improvement.
 
 Rules live in `src/rules.js`; each rule has an ID, severity, title, remediation advice, and a regular expression. Keep rules narrow and explainable.
+
+
+## Finding Title Safe Defaults
+
+When authoring or updating scanner rules, keep `Finding.title` concise, deterministic, and free of raw user-controlled secrets or file contents:
+- **Summarize the risk, not the payload:** e.g. `"Hardcoded API key detected"` instead of embedding the matched token.
+- **Avoid dynamic interpolation of untrusted strings:** keep titles static or limited to safe rule identifiers/filenames so terminal, JSON, and Markdown reports remain readable and safe.
