@@ -1,0 +1,4 @@
+{
+  "topic": "False-positive reporting",
+  "tip": "Include the exact item flagged, what you expected, why you believe it is a false positive, and a small reproducible example or relevant context. Never share passwords, credentials, or private information."
+}
