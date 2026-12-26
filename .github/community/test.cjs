@@ -29,7 +29,8 @@ test('path match wins even without task ID and prevents recycling',()=>{
   assert.ok(!plan([], [pr],free).next.includes(t));
   assert.ok(!plan([{...issue,state:'closed'}],[],free).next.includes(t));
   assert.equal(plan(Array(8).fill(issue),[],free).next.length,0);
-  assert.equal(plan([],Array(8).fill(pr),free).next.length,0);
+  assert.equal(plan(Array(8).fill(issue),[pr],free).next.length,2);
+  assert.equal(plan([],Array(40).fill(pr),free).next.length,0);
   assert.equal(plan([],[],()=>true).next.length,0);
   assert.equal(plan([],[],free).next.length,2);
 });

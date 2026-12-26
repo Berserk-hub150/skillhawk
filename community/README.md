@@ -13,7 +13,7 @@ The workflow checks inactive assignments after seven days. Reply to the reminder
 
 ## Maintainers
 
-The [catalog](../.github/community/tasks.cjs) feeds the [issue queue](https://github.com/Berserk-hub150/skillhawk/actions/workflows/community-issue-factory.yml). It adds at most two new tasks per run, with a ceiling of eight open tasks and a separate limit of eight pending submissions. Existing tasks count toward those limits. A closed identifier stays retired. Check out the repository and run `node --test .github/community/test.cjs` to exercise the rules.
+The [catalog](../.github/community/tasks.cjs) feeds the [issue queue](https://github.com/Berserk-hub150/skillhawk/actions/workflows/community-issue-factory.yml). It adds at most two new tasks per run, with a ceiling of eight tasks outside review and a separate limit of forty pending community submissions. Tasks under review no longer occupy available slots. A closed identifier stays retired. Check out the repository and run `node --test .github/community/test.cjs` to exercise the rules.
 
 The guard reads proposed files as data from GitHub. It never runs code from a contributor's branch. For optional squash merge, approve the current revision as repository owner and add `community-auto-merge`. The twice-daily job requires a clean merge state, passing primary CI for the exact revision, an unambiguous linked task and a single new regular JSON file. Any competing submission or change request leaves the decision to you. You can also [run the merge check](https://github.com/Berserk-hub150/skillhawk/actions/workflows/community-fast-merge.yml) manually for a specific approved PR.
 

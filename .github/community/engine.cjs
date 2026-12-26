@@ -35,7 +35,7 @@ function plan(issues,prs,exists) {
   const order=tasks.filter(t=>!exists(t.file)&&!issues.some(i=>matches(i,t))&&!pending(t,prs).length);
   // Never recycle a closed ID. Throttle intake when maintainers already have work.
   const waiting=prs.filter(p=>p.paths.some(f=>byPath.has(f))).length;
-  return {held,next:order.slice(0,Math.max(0,Math.min(2,8-active.length,8-waiting)))};
+  return {held,next:order.slice(0,Math.max(0,Math.min(2,8-active.length+held.length,40-waiting)))};
 }
 function issueBody(t,url) {
   const edit=url+'/new/main?filename='+encodeURIComponent(t.file)+'&value='+encodeURIComponent(JSON.stringify(t.sample,null,2));

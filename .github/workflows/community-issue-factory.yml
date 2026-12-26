@@ -1,7 +1,7 @@
 name: Issue queue
 on:
   schedule:
-    - cron: '13 7 * * *'
+    - cron: '13 7,19 * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/community-issue-factory.yml']
