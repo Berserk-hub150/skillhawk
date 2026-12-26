@@ -19,3 +19,12 @@ test('overlaps only group shared community paths',()=>{
 test('ranking excludes bots, owner and deleted accounts',()=>{
   assert.deepEqual(rank(['user','user',null,'Berserk-hub150','app[bot]','alex']),[['user',2],['alex',1]]);
 });
+test('patches require an exact placement and preserve the original document',()=>{
+  const {draft}=require('./placements.cjs');
+  const target='Puliczek/awesome-mcp-security';
+  const lines=['# Tools','','### Scanners & auditing','','- (01.12.2026) Existing','- another','','# Next',''];
+  assert.equal(draft(target,catalog[0],'# Unknown','2026-12-26'),null);
+  const d=draft(target,catalog[0],lines.join('\n'),'2026-12-26');
+  assert.match(d.row,/26\.12\.2026/);
+  assert.match(d.patch,/^\+\- \(26\.12\.2026\)/m);
+});

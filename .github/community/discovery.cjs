@@ -1,6 +1,7 @@
 'use strict';
 // GET-only discovery. Do not send PRs, comment on issues or execute target content.
 const fs=require('node:fs');
+const {draft,form,rules}=require('./placements.cjs');
 const owner='Berserk-hub150';
 const catalog=[
   {repo:'skillhawk',title:'SkillHawk',queries:['awesome agent skills security','awesome mcp security'],
@@ -25,6 +26,8 @@ function classify(project,readme,guide,prior){
   return 'Check submission policy';
 }
 async function discover(g,core){
+  fs.mkdirSync('review',{recursive:true});
+  const day=new Date().toISOString().slice(0,10);
   const out=['# Collection review','','Generated '+new Date().toISOString().slice(0,10)+' UTC. Review each policy, prior proposals, placement and wording before sending anything. No external writes.',''];
   const read=async(route,params)=>{
     try{
@@ -35,11 +38,12 @@ async function discover(g,core){
   };
   for(const p of catalog){
     out.push('## '+p.title,'');
-    const targets=new Set([p.seed]);
+    const targets=new Set([p.seed,...(p.repo==='skillhawk'?['Puliczek/awesome-mcp-security','0xNyk/awesome-agent-cortex']:p.repo==='CircuitCraft'?['Mindar/awesome-pcb']:[])]);
     for(const term of p.queries){
       try{
         const {data}=await g.rest.search.repos({q:term+' in:name,description archived:false fork:false stars:>1',per_page:6,sort:'stars'});
-        for(const r of data.items)if(r.owner.login!==owner&&!r.disabled)targets.add(r.full_name);
+        for(const r of data.items)if(r.owner.login!==owner&&!r.disabled&&/awesome|curated|resources/i.test(r.name)
+          && !/theme_|template|papers|keebio|video-skills|3d-skills/i.test(r.name))targets.add(r.full_name);
       }catch{core.warning('Repository search incomplete for '+p.title);}
     }
     let history;
@@ -64,13 +68,27 @@ async function discover(g,core){
           if(guide)break;
         }
         const prior=history.filter(h=>h.html_url.toLowerCase().startsWith(root.toLowerCase()+'/'));
+        if(!prior.length && (rules.has(target)||target==='moosensei/awesome-moodle')){
+          const {data:matches}=await g.rest.search.issuesAndPullRequests({q:'repo:'+target+' "'+p.title+'" in:title,body',per_page:10});
+          prior.push(...matches.items);
+        }
         const status=classify(p,readme,guide,prior);
         out.push('### ['+target+']('+root+') · '+status,'');
         prior.forEach(log);
         if(status.startsWith('Review ')){
           const href='https://github.com/'+owner+'/'+p.repo;
+          if(target==='moosensei/awesome-moodle'){
+            out.push(...form,'');
+            continue;
+          }
+          const change=draft(target,p,readme,day);
+          if(change && status==='Review PR draft'){
+            const file=target.replace('/','--')+'.patch';
+            fs.writeFileSync('review/'+file,change.patch);
+            out.push('Section — '+change.heading+' · Preview file in the artifact — '+file,'');
+          }
           out.push(guide?'Check the contribution guide and README.':'No separate guide found. Check the README and issue templates.',
-            '','Suggested title — Add '+p.title,'','Proposed entry','','```markdown','- ['+p.title+']('+href+') — '+p.description,'```',
+            '','Suggested title — Add '+p.title,'','Proposed entry','','```markdown',change?.row||'- ['+p.title+']('+href+') - '+p.description,'```',
             '','Suggested message','','I maintain '+p.title+'. '+p.description+' I am proposing it for the relevant tools section. The project and examples are available at '+href+'.','');
         }
       }catch{out.push('['+target+']('+root+') — manual check required. Document lookup failed.','');}
@@ -79,7 +97,6 @@ async function discover(g,core){
     history.forEach(log);
     out.push('');
   }
-  fs.mkdirSync('review',{recursive:true});
   fs.writeFileSync('review/collections.md',out.join('\n')+'\n');
   await core.summary.addRaw(out.join('\n').slice(0,120000)).write();
 }
