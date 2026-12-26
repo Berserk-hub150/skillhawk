@@ -1,51 +1,15 @@
-# SkillHawk Community Automation
+# SkillHawk community automation
 
-SkillHawk maintains a bounded pool of useful browser-first contribution tasks backed by a large deterministic catalog.
+[Contributor and maintainer guide](../community/README.md) · [Public dashboard](../community/DASHBOARD.md) · [Review overlapping submissions](../community/DASHBOARD.md#review-overlapping-submissions)
 
-## Flow
+The catalog has 16 legacy entries and 256 topic/angle pairs. Preserve ordering to keep legacy IDs stable. The daily queue also accepts `community_issue_tick` dispatch events. No PAT is needed. The queue checks all labelled tasks, including retired ones, and the changed paths of open PRs. Manual and scheduled runs use the same limits.
 
-`272-task catalog → good first issue → comment/auto-claim → browser edit → PR → automatic task/path/schema validation → CI → fast merge → contributor metrics`
+The guard identifies tasks by ID or file path. The current review policy supersedes earlier issue instructions. Use `/claim` and provide an explicit closing reference. Fast merges are opt-in after approval. An older submission does not need to be reopened or resubmitted for manual review.
 
-Only unfinished tasks may be offered again. A task closed as completed is never reset merely to create a fresh issue.
+The dashboard records one snapshot per UTC date, retains up to 366 samples and refreshes the README summary. Ranking uses merged PRs. The separate discovery workflow creates review drafts as artifacts and never submits them.
 
-## Inventory
+## Find a collection
 
-- 16 curated legacy tasks in `community/backlog/tasks.json`.
-- 16 SkillHawk-specific categories × 16 contribution angles in `community/backlog/catalog.json`.
-- 256 generated tasks plus the 16 legacy tasks = **272 distinct opportunities**.
-- Generated task IDs begin at `MC-100` and map deterministically to one category/angle pair.
+Open [Review collection proposals](https://github.com/Berserk-hub150/skillhawk/actions/workflows/promotion-discovery.yml), select a daily run and read the job summary or download `collection-drafts`. It covers SkillHawk, AI Skill Navigator and CircuitCraft. It checks public READMEs, common contribution-guide paths and earlier proposals by the owner. Matching is heuristic. Confirm the list is active and re-read its submission policy, including any author disclosure rules. Recheck open and closed PRs before submitting. If the list asks for a form, follow that route. Skip any list that does not welcome the submission.
 
-## Workflows
-
-- `community-issue-factory.yml` runs every ~17 minutes and keeps at most 12 open micro-contribution issues.
-- The factory also accepts manual and HTTP `repository_dispatch` triggers and skips its scheduled fallback when a dispatch already ran recently.
-- `community-auto-assign.yml` assigns the first interested commenter and acknowledges the claim.
-- `community-pr-guard.yml` validates the exact task path, JSON schema, placeholder replacement, basic secret-safety checks, and issue link.
-- `community-fast-merge.yml` can squash-merge only a validated one-file micro-contribution after CI succeeds.
-- `community-stale-requeue.yml` checks hourly and releases genuinely abandoned work after its inactivity window.
-- `community-pr-welcome.yml` identifies first-time SkillHawk PR authors and gives immediate status guidance.
-- `community-author-index.yml` periodically/backfill-indexes all historical PR authors in one consolidated file.
-- `community-contributor-ledger.yml` records unique merged micro-contributors.
-- `community-metrics.yml` stores a daily public snapshot of stars, forks, open tasks, and merged micro-contributions.
-- `community-backlog-maintenance.yml` audits unused inventory weekly; at five or fewer unused tasks it opens one maintenance issue requesting genuinely new catalog entries instead of resetting completed work.
-- `community-content-archive.yml` runs weekly and, at 100+ community JSON files, moves the oldest half into a content-preserving archive. Archived task IDs remain completed and are not reissued.
-
-## Labels and categories
-
-The factory creates and uses newcomer/discovery labels including `good first issue`, `help wanted`, `community`, `up-for-grabs`, `first-timers-only`, `low hanging fruit`, `enhancement`, `micro-contribution`, `beginner-friendly`, `type: task`, and one `category:*` label. `hacktoberfest` is only attached during September/October.
-
-## Automation identity
-
-By default the factory uses `GITHUB_TOKEN`. Maintainers may configure `COMMUNITY_AUTOMATION_TOKEN` when a separate repository-scoped automation token is technically useful. Generated issues always contain an explicit automation marker and notice, regardless of which token is used.
-
-## External scheduler
-
-See `docs/COMMUNITY_EXTERNAL_SCHEDULER.md`. GitHub's authenticated `repository_dispatch` endpoint is the external HTTP entry point, so no separate web service is required.
-
-## Engagement behavior
-
-SkillHawk uses deterministic acknowledgement reactions as functional feedback: one reaction for a successful issue claim and limited welcome reactions for a micro-PR. It does not create random reaction bursts.
-
-## Completed work
-
-Completed contributions stay completed. The system can re-offer tasks closed as abandoned (`not_planned`) but does not reset completed tasks, delete completed contributions to manufacture more work, or require a star for acceptance.
+The workflow uses read-only repository permissions. It never calls the legacy publishing tool. Drafts are visible to readers of workflow runs. Do not include private material.

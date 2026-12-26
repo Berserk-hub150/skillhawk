@@ -2,7 +2,7 @@
 
 <img src="assets/skillhawk-logo.png" alt="SkillHawk logo" width="190" />
 
-# SkillHawks
+# SkillHawk
 
 ### Security scanner + hands-on lab for AI Agent Skills, `SKILL.md` and MCP configs
 
@@ -13,6 +13,14 @@
 ![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 [![Good First Issues](https://img.shields.io/github/issues/Berserk-hub150/skillhawk/good%20first%20issue?label=good%20first%20issues)](https://github.com/Berserk-hub150/skillhawk/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22)
+
+[Display scan status](#share-your-scan-status) · [Write a practical scanner tip](community/README.md) · [Contributors](https://github.com/Berserk-hub150/skillhawk/blob/main/community/DASHBOARD.md#contributors)
+
+[![Available tasks](https://img.shields.io/github/issues-search/Berserk-hub150/skillhawk?query=is%3Aissue%20is%3Aopen%20label%3Amicro-contribution%20-label%3A%22in%20review%22%20no%3Aassignee&label=available%20tasks)](https://github.com/Berserk-hub150/skillhawk/issues?q=is%3Aissue+is%3Aopen+label%3Amicro-contribution+-label%3A%22in+review%22+no%3Aassignee)
+
+<!-- portfolio:start -->
+123 stars · 109 forks · 23 external PR authors · [Community dashboard](community/DASHBOARD.md)
+<!-- portfolio:end -->
 
 ## 🧪 5-Minute AI Agent Security Challenge
 
@@ -144,6 +152,16 @@ jobs:
 ```
 
 Every push and pull request can now be checked by SkillHawk.
+
+### Share your scan status
+
+After the first run, put this badge in your README. Replace both instances of `OWNER/REPO` with your project and adjust the workflow filename and branch if needed.
+
+```markdown
+[![SkillHawk scan](https://github.com/OWNER/REPO/actions/workflows/skillhawk.yml/badge.svg?branch=main)](https://github.com/OWNER/REPO/actions/workflows/skillhawk.yml)
+```
+
+The badge reports the workflow result for the configured threshold. It does not certify the project as secure. [About the scanner](https://github.com/Berserk-hub150/skillhawk).
 
 ---
 
