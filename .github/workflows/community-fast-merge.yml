@@ -26,7 +26,7 @@ jobs:
 
             if (context.eventName === 'workflow_run') {
               const run = context.payload.workflow_run;
-              if (run.name !== 'CI' || run.conclusion !== 'success') {
+              if (run.event !== 'pull_request' || run.name !== 'CI' || run.conclusion !== 'success') {
                 console.log(`CI did not finish successfully: ${run.conclusion}`);
                 return;
               }
@@ -57,7 +57,9 @@ jobs:
               pull_number: prNumber
             });
 
-            if (pr.state !== 'open' || pr.draft) return;
+            if (pr.state !== 'open' || pr.draft || pr.base.ref !== 'main') return;
+            if (ciPassed && context.payload.workflow_run.head_sha !== pr.head.sha) return;
+            if (!(pr.labels || []).some(label => label.name === 'community-approved')) return;
 
             const labels = (pr.labels || []).map(label => label.name);
             if (!labels.includes('community-fast-path')) return;
@@ -86,9 +88,9 @@ jobs:
               per_page: 100
             });
 
-            const relevant = files.filter(file => file.filename !== 'package-lock.json');
+            const relevant = files;
             if (
-              relevant.length !== 1 ||
+              pr.changed_files !== 1 || relevant.length !== 1 || relevant[0].status !== 'added' ||
               !/^community\/micro-contributions\/[a-z0-9-]+\/[a-z0-9-]+\.json$/.test(relevant[0].filename)
             ) {
               console.log('PR no longer matches the safe categorized fast-path shape.');
