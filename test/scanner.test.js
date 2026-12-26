@@ -7,6 +7,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { scanTarget, scanTextContent, normalizeGitHubRepoUrl, meetsThreshold } from '../src/scanner.js';
+import { RULES } from '../src/rules.js';
 import { toSarif } from '../src/sarif.js';
 
 const execFileAsync = promisify(execFile);
@@ -135,9 +136,11 @@ test('SARIF output is valid SARIF 2.1.0 with rule metadata and locations', () =>
     assert.ok(typeof rule.shortDescription.text === 'string' && rule.shortDescription.text.length > 0);
     assert.ok(['error', 'warning', 'note'].includes(rule.defaultConfiguration.level));
   }
+  assert.ok(driver.rules.some((rule) => rule.id === 'SH015'));
+  assert.equal(new Set(driver.rules.map((rule) => rule.id)).size, driver.rules.length);
   assert.deepEqual(
     driver.rules.map((rule) => rule.id).sort(),
-    ['SH001', 'SH002', 'SH003', 'SH004', 'SH005', 'SH006', 'SH007', 'SH008', 'SH009', 'SH010', 'SH011', 'SH012', 'SH013', 'SH014'].sort(),
+    RULES.map((rule) => rule.id).sort(),
   );
 
   assert.ok(sarif.runs[0].results.length > 0);
