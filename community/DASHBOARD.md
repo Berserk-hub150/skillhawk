@@ -1,11 +1,11 @@
 # Open-source portfolio
 
-2026-12-26 UTC · Public GitHub activity · Target of 4,000 stars per project
+2026-12-27 UTC · Public GitHub activity · Target of 4,000 stars per project
 
 | Project | Stars | 7d change | To goal | Forks | Open issues | Open PRs | Merged PRs | External authors |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [skillhawk](https://github.com/Berserk-hub150/skillhawk) | 123 | — | 3877 | 109 | 46 | 41 | 34 | 23 |
-| [moodle-ai-skill-navigator](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | 281 | — | 3719 | 34 | 4 | 0 | 49 | 22 |
+| [skillhawk](https://github.com/Berserk-hub150/skillhawk) | 123 | — | 3877 | 109 | 48 | 41 | 34 | 23 |
+| [moodle-ai-skill-navigator](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | 281 | — | 3719 | 34 | 4 | 0 | 50 | 22 |
 | [CircuitCraft](https://github.com/Berserk-hub150/CircuitCraft) | 81 | — | 3919 | 0 | 4 | 7 | 2 | 0 |
 
 The seven-day change appears once a snapshot exists for that date. Open issues exclude pull requests. [Daily data](history.json).
