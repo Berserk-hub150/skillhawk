@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Safe defaults",
+  "tip": "Use clear, specific titles that describe the security finding without exposing sensitive details by default. Prefer a safe, general title and include additional context only when it is appropriate for the intended audience."
+}
