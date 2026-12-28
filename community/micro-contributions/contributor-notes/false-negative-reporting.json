@@ -1,0 +1,4 @@
+{
+  "topic": "False-negative reporting",
+  "tip": "When reporting a missed detection, include the detection context, expected result, actual result, application version, and relevant steps to reproduce the issue. Remove personal or sensitive information before submitting."
+}
