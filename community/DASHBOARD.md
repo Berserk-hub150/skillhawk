@@ -1,12 +1,12 @@
 # Open-source portfolio
 
-2026-12-28 UTC · Public GitHub activity · Target of 4,000 stars per project
+2026-12-29 UTC · Public GitHub activity · Target of 4,000 stars per project
 
 | Project | Stars | 7d change | To goal | Forks | Open issues | Open PRs | Merged PRs | External authors |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [skillhawk](https://github.com/Berserk-hub150/skillhawk) | 124 | — | 3876 | 109 | 52 | 41 | 34 | 23 |
-| [moodle-ai-skill-navigator](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | 281 | — | 3719 | 35 | 6 | 0 | 50 | 22 |
-| [CircuitCraft](https://github.com/Berserk-hub150/CircuitCraft) | 81 | — | 3919 | 0 | 6 | 7 | 2 | 0 |
+| [skillhawk](https://github.com/Berserk-hub150/skillhawk) | 125 | — | 3875 | 108 | 54 | 41 | 34 | 23 |
+| [moodle-ai-skill-navigator](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | 281 | — | 3719 | 36 | 6 | 0 | 52 | 23 |
+| [CircuitCraft](https://github.com/Berserk-hub150/CircuitCraft) | 81 | — | 3919 | 0 | 8 | 7 | 2 | 0 |
 
 The seven-day change appears once a snapshot exists for that date. Open issues exclude pull requests. [Daily data](history.json).
 
@@ -36,7 +36,7 @@ Ranked by merged PRs in each project. Project owner and bot accounts are exclude
 
 ### moodle-ai-skill-navigator
 
-[Tanvinaik09](https://github.com/Tanvinaik09) × 3 · [nikhiljangid120](https://github.com/nikhiljangid120) × 2 · [victorhobdev](https://github.com/victorhobdev) × 2 · [ymuft](https://github.com/ymuft) × 2 · [29miaoet](https://github.com/29miaoet) × 1 · [ashudhanda](https://github.com/ashudhanda) × 1 · [cgkol2005](https://github.com/cgkol2005) × 1 · [CiviJS](https://github.com/CiviJS) × 1 · [DivyaMhatre6](https://github.com/DivyaMhatre6) × 1 · [Gambit-Checkmate](https://github.com/Gambit-Checkmate) × 1 · [Joereaver](https://github.com/Joereaver) × 1 · [koliHarshad](https://github.com/koliHarshad) × 1 · [murakas82](https://github.com/murakas82) × 1 · [mythizo](https://github.com/mythizo) × 1 · [open-source-learner](https://github.com/open-source-learner) × 1 · [RnKt](https://github.com/RnKt) × 1 · [RohaizadMaznan](https://github.com/RohaizadMaznan) × 1 · [saroshkumar-ops](https://github.com/saroshkumar-ops) × 1 · [shihabulminhaz](https://github.com/shihabulminhaz) × 1 · [SHIL0018](https://github.com/SHIL0018) × 1 · [Sujoy-004](https://github.com/Sujoy-004) × 1 · [Vincent5201](https://github.com/Vincent5201) × 1
+[Tanvinaik09](https://github.com/Tanvinaik09) × 3 · [codedbyfj](https://github.com/codedbyfj) × 2 · [nikhiljangid120](https://github.com/nikhiljangid120) × 2 · [victorhobdev](https://github.com/victorhobdev) × 2 · [ymuft](https://github.com/ymuft) × 2 · [29miaoet](https://github.com/29miaoet) × 1 · [ashudhanda](https://github.com/ashudhanda) × 1 · [cgkol2005](https://github.com/cgkol2005) × 1 · [CiviJS](https://github.com/CiviJS) × 1 · [DivyaMhatre6](https://github.com/DivyaMhatre6) × 1 · [Gambit-Checkmate](https://github.com/Gambit-Checkmate) × 1 · [Joereaver](https://github.com/Joereaver) × 1 · [koliHarshad](https://github.com/koliHarshad) × 1 · [murakas82](https://github.com/murakas82) × 1 · [mythizo](https://github.com/mythizo) × 1 · [open-source-learner](https://github.com/open-source-learner) × 1 · [RnKt](https://github.com/RnKt) × 1 · [RohaizadMaznan](https://github.com/RohaizadMaznan) × 1 · [saroshkumar-ops](https://github.com/saroshkumar-ops) × 1 · [shihabulminhaz](https://github.com/shihabulminhaz) × 1 · [SHIL0018](https://github.com/SHIL0018) × 1 · [Sujoy-004](https://github.com/Sujoy-004) × 1 · [Vincent5201](https://github.com/Vincent5201) × 1
 
 ### CircuitCraft
 
