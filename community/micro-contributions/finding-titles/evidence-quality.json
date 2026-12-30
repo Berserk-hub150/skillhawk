@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Evidence quality",
+  "tip": "Name the risky behavior and exact file or field in the title, such as an unescaped shell argument in deploy.sh, instead of vague labels like Security Issue. Include only the minimum detail needed to verify and fix it, leaving out secrets, tokens, or full command payloads."
+}
