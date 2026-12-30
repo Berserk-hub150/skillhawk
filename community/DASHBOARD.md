@@ -1,12 +1,12 @@
 # Open-source portfolio
 
-2026-12-29 UTC · Public GitHub activity · Target of 4,000 stars per project
+2026-12-30 UTC · Public GitHub activity · Target of 4,000 stars per project
 
 | Project | Stars | 7d change | To goal | Forks | Open issues | Open PRs | Merged PRs | External authors |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [skillhawk](https://github.com/Berserk-hub150/skillhawk) | 125 | — | 3875 | 108 | 54 | 41 | 34 | 23 |
-| [moodle-ai-skill-navigator](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | 281 | — | 3719 | 36 | 6 | 0 | 52 | 23 |
-| [CircuitCraft](https://github.com/Berserk-hub150/CircuitCraft) | 81 | — | 3919 | 0 | 8 | 7 | 2 | 0 |
+| [skillhawk](https://github.com/Berserk-hub150/skillhawk) | 125 | — | 3875 | 108 | 54 | 40 | 34 | 23 |
+| [moodle-ai-skill-navigator](https://github.com/Berserk-hub150/moodle-ai-skill-navigator) | 282 | — | 3718 | 37 | 6 | 0 | 56 | 24 |
+| [CircuitCraft](https://github.com/Berserk-hub150/CircuitCraft) | 81 | — | 3919 | 0 | 10 | 7 | 2 | 0 |
 
 The seven-day change appears once a snapshot exists for that date. Open issues exclude pull requests. [Daily data](history.json).
 
@@ -20,9 +20,9 @@ These PRs touch the same community JSON file. Compare their contents before deci
 | skillhawk | `community/micro-contributions/contributor-notes/sarif-result-quality.json` | [#181](https://github.com/Berserk-hub150/skillhawk/pull/181) · [#197](https://github.com/Berserk-hub150/skillhawk/pull/197) · [#284](https://github.com/Berserk-hub150/skillhawk/pull/284) |
 | skillhawk | `community/micro-contributions/contributor-notes/skill-trust-boundary.json` | [#185](https://github.com/Berserk-hub150/skillhawk/pull/185) · [#216](https://github.com/Berserk-hub150/skillhawk/pull/216) · [#298](https://github.com/Berserk-hub150/skillhawk/pull/298) |
 | skillhawk | `community/micro-contributions/contributor-notes/safe-fixture-writing.json` | [#194](https://github.com/Berserk-hub150/skillhawk/pull/194) · [#207](https://github.com/Berserk-hub150/skillhawk/pull/207) · [#210](https://github.com/Berserk-hub150/skillhawk/pull/210) |
-| skillhawk | `community/micro-contributions/finding-titles/safe-defaults.json` | [#230](https://github.com/Berserk-hub150/skillhawk/pull/230) · [#314](https://github.com/Berserk-hub150/skillhawk/pull/314) · [#323](https://github.com/Berserk-hub150/skillhawk/pull/323) |
 | skillhawk | `community/micro-contributions/contributor-notes/actionable-remediation.json` | [#188](https://github.com/Berserk-hub150/skillhawk/pull/188) · [#214](https://github.com/Berserk-hub150/skillhawk/pull/214) |
 | skillhawk | `community/micro-contributions/contributor-notes/educational-warning.json` | [#201](https://github.com/Berserk-hub150/skillhawk/pull/201) · [#204](https://github.com/Berserk-hub150/skillhawk/pull/204) |
+| skillhawk | `community/micro-contributions/finding-titles/safe-defaults.json` | [#230](https://github.com/Berserk-hub150/skillhawk/pull/230) · [#323](https://github.com/Berserk-hub150/skillhawk/pull/323) |
 | skillhawk | `community/micro-contributions/finding-titles/least-privilege.json` | [#251](https://github.com/Berserk-hub150/skillhawk/pull/251) · [#297](https://github.com/Berserk-hub150/skillhawk/pull/297) |
 | skillhawk | `community/micro-contributions/finding-titles/clarity.json` | [#265](https://github.com/Berserk-hub150/skillhawk/pull/265) · [#317](https://github.com/Berserk-hub150/skillhawk/pull/317) |
 
@@ -36,7 +36,7 @@ Ranked by merged PRs in each project. Project owner and bot accounts are exclude
 
 ### moodle-ai-skill-navigator
 
-[Tanvinaik09](https://github.com/Tanvinaik09) × 3 · [codedbyfj](https://github.com/codedbyfj) × 2 · [nikhiljangid120](https://github.com/nikhiljangid120) × 2 · [victorhobdev](https://github.com/victorhobdev) × 2 · [ymuft](https://github.com/ymuft) × 2 · [29miaoet](https://github.com/29miaoet) × 1 · [ashudhanda](https://github.com/ashudhanda) × 1 · [cgkol2005](https://github.com/cgkol2005) × 1 · [CiviJS](https://github.com/CiviJS) × 1 · [DivyaMhatre6](https://github.com/DivyaMhatre6) × 1 · [Gambit-Checkmate](https://github.com/Gambit-Checkmate) × 1 · [Joereaver](https://github.com/Joereaver) × 1 · [koliHarshad](https://github.com/koliHarshad) × 1 · [murakas82](https://github.com/murakas82) × 1 · [mythizo](https://github.com/mythizo) × 1 · [open-source-learner](https://github.com/open-source-learner) × 1 · [RnKt](https://github.com/RnKt) × 1 · [RohaizadMaznan](https://github.com/RohaizadMaznan) × 1 · [saroshkumar-ops](https://github.com/saroshkumar-ops) × 1 · [shihabulminhaz](https://github.com/shihabulminhaz) × 1 · [SHIL0018](https://github.com/SHIL0018) × 1 · [Sujoy-004](https://github.com/Sujoy-004) × 1 · [Vincent5201](https://github.com/Vincent5201) × 1
+[codedbyfj](https://github.com/codedbyfj) × 5 · [Tanvinaik09](https://github.com/Tanvinaik09) × 3 · [nikhiljangid120](https://github.com/nikhiljangid120) × 2 · [victorhobdev](https://github.com/victorhobdev) × 2 · [ymuft](https://github.com/ymuft) × 2 · [29miaoet](https://github.com/29miaoet) × 1 · [ashudhanda](https://github.com/ashudhanda) × 1 · [cgkol2005](https://github.com/cgkol2005) × 1 · [CiviJS](https://github.com/CiviJS) × 1 · [DivyaMhatre6](https://github.com/DivyaMhatre6) × 1 · [Gambit-Checkmate](https://github.com/Gambit-Checkmate) × 1 · [Joereaver](https://github.com/Joereaver) × 1 · [KGKallasmaa](https://github.com/KGKallasmaa) × 1 · [koliHarshad](https://github.com/koliHarshad) × 1 · [murakas82](https://github.com/murakas82) × 1 · [mythizo](https://github.com/mythizo) × 1 · [open-source-learner](https://github.com/open-source-learner) × 1 · [RnKt](https://github.com/RnKt) × 1 · [RohaizadMaznan](https://github.com/RohaizadMaznan) × 1 · [saroshkumar-ops](https://github.com/saroshkumar-ops) × 1 · [shihabulminhaz](https://github.com/shihabulminhaz) × 1 · [SHIL0018](https://github.com/SHIL0018) × 1 · [Sujoy-004](https://github.com/Sujoy-004) × 1 · [Vincent5201](https://github.com/Vincent5201) × 1
 
 ### CircuitCraft
 
