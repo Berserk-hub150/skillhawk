@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Remediation quality",
+  "tip": "Pair the issue with a concrete target action in the title, such as 'Validate redirect URLs against an allowlist in /login' instead of 'Fix open redirect', so the assignee knows the safer boundary to implement from the title alone."
+}
