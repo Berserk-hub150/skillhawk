@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Edge cases",
+  "tip": "When one root cause triggers the same issue across several handlers or generated files, name the shared helper and note how many callers are affected in the title so reviewers do not close the ticket after patching only the first caller."
+}
