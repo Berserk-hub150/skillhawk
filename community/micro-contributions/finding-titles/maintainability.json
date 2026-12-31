@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Maintainability",
+  "tip": "Use a consistent issue-in-component title format based on stable module or route names instead of transient line numbers or commit hashes, so triage history stays searchable and future re-scans match earlier findings."
+}
