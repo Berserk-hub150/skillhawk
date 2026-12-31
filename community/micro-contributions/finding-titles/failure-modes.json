@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Failure modes",
+  "tip": "Vague titles like 'Security issue in auth' cause teams to misroute tickets, leave duplicate findings open, or close a bug after fixing the wrong endpoint while the actual vulnerable code path stays exposed."
+}
