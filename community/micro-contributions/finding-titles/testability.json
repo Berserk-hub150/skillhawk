@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Testability",
+  "tip": "Include the observable boundary and expected check in the title, such as 'Unauthenticated GET /api/export returns cached rows (verify 401)', so reviewers can confirm the fix with one targeted request instead of re-reading the whole scanner report."
+}
