@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Privacy",
+  "tip": "Replace real tokens, emails, account IDs, and home-directory paths with placeholders like repo-root or redacted-id in finding titles, because titles are copied into chat notifications, triage boards, and public issue trackers."
+}
