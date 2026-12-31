@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Scope",
+  "tip": "A finding title should name the one behavior being reviewed, not the whole file or feature. Keep it to the exact call or check that failed, so a reader can tell findings apart when one file carries several."
+}
