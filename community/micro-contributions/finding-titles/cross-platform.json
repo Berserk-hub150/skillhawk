@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Cross-platform behavior",
+  "tip": "Name the affected OS when a finding depends on platform behavior, such as case-insensitive paths on Windows or macOS, backslash separators on Windows, or POSIX file modes on Linux, so reviewers do not dismiss the bug after testing only one OS."
+}
