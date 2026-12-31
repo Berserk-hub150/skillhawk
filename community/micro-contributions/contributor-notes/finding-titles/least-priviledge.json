@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Least privilege",
+  "tip": "Name the exact overly broad permission or unrestricted scope in the finding title—such as 'Unrestricted filesystem write access' instead of 'Bad file permissions'—so reviewers immediately see how to narrow access to the minimum required."
+}
