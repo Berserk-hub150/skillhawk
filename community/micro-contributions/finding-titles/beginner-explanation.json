@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Beginner explanation",
+  "tip": "State the concrete behavior and effect in plain language, such as 'Missing CSRF check lets another site submit profile updates for a signed-in user', rather than labels like 'Critical exploit' that hide why the finding matters."
+}
