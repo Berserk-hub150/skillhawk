@@ -1022,5 +1022,13 @@
     "openIssues": 94,
     "openMicroContributions": 20,
     "mergedMicroContributions": 16
+  },
+  {
+    "collectedAt": "2026-12-31T00:30:17.283Z",
+    "stars": 125,
+    "forks": 109,
+    "openIssues": 96,
+    "openMicroContributions": 21,
+    "mergedMicroContributions": 16
   }
 ]
