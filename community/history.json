@@ -172,5 +172,34 @@
         "authors": 0
       }
     }
+  },
+  {
+    "day": "2027-01-01",
+    "projects": {
+      "skillhawk": {
+        "stars": 126,
+        "forks": 112,
+        "issues": 59,
+        "prs": 52,
+        "merged": 34,
+        "authors": 23
+      },
+      "moodle-ai-skill-navigator": {
+        "stars": 282,
+        "forks": 39,
+        "issues": 3,
+        "prs": 0,
+        "merged": 65,
+        "authors": 27
+      },
+      "CircuitCraft": {
+        "stars": 82,
+        "forks": 0,
+        "issues": 30,
+        "prs": 7,
+        "merged": 2,
+        "authors": 0
+      }
+    }
   }
 ]

@@ -19,7 +19,7 @@
 [![Available tasks](https://img.shields.io/github/issues-search/Berserk-hub150/skillhawk?query=is%3Aissue%20is%3Aopen%20label%3Amicro-contribution%20-label%3A%22in%20review%22%20no%3Aassignee&label=available%20tasks)](https://github.com/Berserk-hub150/skillhawk/issues?q=is%3Aissue+is%3Aopen+label%3Amicro-contribution+-label%3A%22in+review%22+no%3Aassignee)
 
 <!-- portfolio:start -->
-126 stars · 110 forks · 23 external PR authors · [Community dashboard](community/DASHBOARD.md)
+126 stars · 112 forks · 23 external PR authors · [Community dashboard](community/DASHBOARD.md)
 <!-- portfolio:end -->
 
 ## 🧪 5-Minute AI Agent Security Challenge
