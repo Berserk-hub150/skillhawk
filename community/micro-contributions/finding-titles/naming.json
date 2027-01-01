@@ -1,0 +1,5 @@
+{
+  "category": "finding-titles",
+  "topic": "Finding titles — Naming",
+  "tip": "Name the observed behavior and its target, such as 'Install script uploads environment variables', rather than 'Dangerous script detected'. Use only verbs the evidence supports."
+}
